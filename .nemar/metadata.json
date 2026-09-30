@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ROAMM",
-  "description": "ROAMM is a large-scale multimodal dataset combining simultaneous EEG and eye-tracking recordings collected during naturalistic reading, with span-level mind-wandering annotations from 44 participants. It provides a benchmark for mind-wandering detection and EEG-to-text decoding, supporting research on attention-related degradation in language decoding from brain activity during naturalistic reading.",
-  "methods_description": "Data were collected using a BioSemi ActiveTwo 64-channel EEG system with simultaneous eye-tracking via an SR Research EyeLink 1000 Plus, during a naturalistic reading task (ReMind) involving standardized articles and retrospective self-report of mind-wandering, along with page-level multiple-choice reading comprehension assessments.",
+  "description": "ROAMM (Reading Observed At Mindless Moments) is a multimodal dataset of simultaneous EEG and eye-tracking recordings from 44 participants during naturalistic reading, with span-level mind-wandering annotations collected through a retrospective self-report paradigm. It serves as a benchmark for mind-wandering detection and EEG-to-text decoding, and supports research on how attention lapses degrade language decoding from brain activity. Synchronized machine-learning-ready data, reading stimuli and page-level comprehension scores are included.",
+  "methods_description": "Participants read standardized articles while EEG was recorded with a BioSemi ActiveTwo 64-channel system and eye movements were tracked with an SR Research EyeLink 1000 Plus. Mind wandering was annotated at the span level using a retrospective self-report paradigm (ReMind task), and comprehension was assessed with page-level multiple-choice questions.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +17,10 @@
       "term": "EEG"
     },
     {
-      "term": "Eye-Tracking"
+      "term": "eye tracking"
     },
     {
-      "term": "mind-wandering"
+      "term": "mind wandering"
     },
     {
       "term": "naturalistic reading"
@@ -30,6 +30,11 @@
     },
     {
       "term": "attention"
+    },
+    {
+      "term": "Reading",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011932"
     }
   ],
   "related_identifiers": [
@@ -56,7 +61,7 @@
     "eeg"
   ],
   "sizes": [
-    "50.0 GB (246 files)"
+    "46.59 GB (246 files)"
   ],
   "formats": [
     ".csv",
